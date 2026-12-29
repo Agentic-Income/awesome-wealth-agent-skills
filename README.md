@@ -1,5 +1,9 @@
 # Awesome Wealth Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Two robots, Mini Frank and a red lobster study a crack at the top of a stone bridge model">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/Agentic-Income/awesome-wealth-agent-skills?style=flat)](https://github.com/Agentic-Income/awesome-wealth-agent-skills) [![Last commit](https://img.shields.io/github/last-commit/Agentic-Income/awesome-wealth-agent-skills?style=flat)](https://github.com/Agentic-Income/awesome-wealth-agent-skills/commits/main)
 
 > Web-first resources for financial research, reporting, scenario analysis, and governance—educational and analytical only, never personalized financial advice.
